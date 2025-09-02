@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alecs\\source\\repos\\TestGitProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60BD6E77-8B2B-482F-88B7-D39C8BA91D12}|TestGitProject\\TestGitProject.fsproj|c:\\users\\alecs\\source\\repos\\testgitproject\\testgitproject\\program.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}",
+      "RelativeMoniker": "D:0:0:{60BD6E77-8B2B-482F-88B7-D39C8BA91D12}|TestGitProject\\TestGitProject.fsproj|solutionrelative:testgitproject\\program.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.fs",
+              "DocumentMoniker": "C:\\Users\\alecs\\source\\repos\\TestGitProject\\TestGitProject\\Program.fs",
+              "RelativeDocumentMoniker": "TestGitProject\\Program.fs",
+              "ToolTip": "C:\\Users\\alecs\\source\\repos\\TestGitProject\\TestGitProject\\Program.fs",
+              "RelativeToolTip": "TestGitProject\\Program.fs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-02T16:28:47.056Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
